@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+     background: linear-gradient(to right, #062047, #599cbb, #023544);
+    margin: 0;
+}
+
+header {
+    background: #31588b;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    text-align: center;
+    padding: 20px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.cartelera {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.pelicula {
+    background: white;
+    width: 220px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px #ccc;
+}
+
+.pelicula img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.pelicula h2,
+.pelicula p {
+    padding: 0 12px;
+}
+#bot1{
+    background-color: rgb(255, 115, 0);
+}
+#bot2{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+#bot3{
+    background-color: rgb(255, 94, 0);
+}

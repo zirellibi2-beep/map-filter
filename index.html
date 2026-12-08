@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+
+    <header>
+        <h1> 🎬 Mi cartelera de cine <span>LIBI</span></h1>
+        <p>Encuentra tu próxima película</p>
+    </header>
+
+
+    <nav>
+        <button id="bot1" onclick="mostrarPeliculas('Todas')">Todas</button>
+        <button  id="bot2"  onclick="mostrarPeliculas('Animación')">Animación</button>
+        <button id="bot3" onclick="mostrarPeliculas('Acción')">Acción</button>
+
+        <button id="bot1" onclick="mostrarPeliculas('Aventura')">Aventura</button>
+        <button id="bot1" onclick="mostrarPeliculas('Comedia')">Comedia</button>
+    </nav>
+
+
+    <main>
+        <section id="cartelera" class="cartelera"></section>
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
